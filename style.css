@@ -1,0 +1,241 @@
+
+/* =================================
+   1. PENGATURAN DASAR
+================================= */
+
+body {
+    background-color: #f1f4f9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* =================================
+   2. NAVBAR
+================================= */
+
+.navbar {
+    height: 65px;
+    padding: 10px 20px;
+}
+
+/* =================================
+   3. SIDEBAR
+================================= */
+
+.sidebar {
+    background-color: #19233b;
+    min-height: 100vh;
+    padding: 25px 15px;
+    margin-top: 65px;
+}
+
+.sidebar h5 {
+    font-weight: bold;
+}
+
+.menu-title {
+    color: #9ca9c5;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.menu-link {
+    display: block;
+    color: #dce4f5;
+    text-decoration: none;
+    padding: 11px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.menu-link i {
+    margin-right: 8px;
+}
+
+.menu-link:hover {
+    background-color: #3157d5;
+    color: white;
+}
+
+.aktif-menu {
+    background-color: #3157d5;
+    color: white;
+}
+
+/* =================================
+   4. KONTEN UTAMA
+================================= */
+
+.content {
+    margin-top: 65px;
+    padding: 25px;
+}
+
+/* =================================
+   5. HALAMAN
+================================= */
+
+.halaman {
+    display: none;
+}
+
+.halaman.aktif {
+    display: block;
+}
+
+/* =================================
+   6. JUDUL
+================================= */
+
+h3 {
+    color: #19233b;
+    font-weight: bold;
+}
+
+/* =================================
+   7. KARTU DASHBOARD
+================================= */
+
+.dashboard-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.dashboard-card p {
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+.dashboard-card h3,
+.dashboard-card h4 {
+    font-weight: bold;
+}
+
+.card-icon {
+    color: #0d6efd;
+    font-size: 25px;
+}
+
+/* =================================
+   8. CARD
+================================= */
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* =================================
+   9. TABEL
+================================= */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #e8edfa;
+    color: #19233b;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* =================================
+   10. FORMULIR
+================================= */
+
+.form-control,
+.form-select {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+/* =================================
+   11. TOMBOL
+================================= */
+
+.btn {
+    border-radius: 6px;
+}
+
+/* =================================
+   12. RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        min-height: auto;
+        margin-top: 65px;
+        padding: 15px;
+    }
+
+    .sidebar .menu-link {
+        display: inline-block;
+        margin-right: 3px;
+    }
+
+    .content {
+        margin-top: 0;
+        padding: 15px;
+    }
+
+    .menu-title {
+        margin-top: 15px;
+    }
+
+    .navbar-text {
+        font-size: 12px;
+    }
+}
+
+/* =================================
+   13. CETAK LAPORAN
+================================= */
+
+@media print {
+
+    .navbar,
+    .sidebar,
+    button {
+        display: none !important;
+    }
+
+    .content {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+
+    .halaman {
+        display: none !important;
+    }
+
+    #laporan {
+        display: block !important;
+    }
+
+    .card {
+        box-shadow: none;
+    }
+}

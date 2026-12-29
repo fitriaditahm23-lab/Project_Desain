@@ -1,0 +1,21 @@
+SIPENBAR - VERSI FRONTEND SAJA
+
+Proyek ini hanya menggunakan:
+- HTML untuk struktur halaman
+- CSS untuk tampilan
+- Bootstrap 5 untuk membantu desain responsif
+- JavaScript untuk fitur dan interaksi
+
+Tidak menggunakan:
+- Database MySQL
+- PHP
+- Backend atau API server
+
+Cara menjalankan:
+1. Ekstrak folder proyek.
+2. Buka folder proyek2.
+3. Klik dua kali index.html atau buka index.html melalui browser.
+
+Catatan penyimpanan:
+Proyek ini menggunakan Local Storage pada browser agar data yang dimasukkan tetap tersimpan di browser tersebut setelah halaman dimuat ulang. Local Storage bukan database MySQL dan tidak memerlukan server/backend.
+Jika data browser dihapus atau website dibuka di browser/perangkat lain, data lokal tersebut tidak otomatis ikut berpindah.
